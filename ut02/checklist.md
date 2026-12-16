@@ -1,8 +1,8 @@
 # Checklist de Verificación - Servicio FTP (vsftpd)
 
-**Alumno/a:** [Nombre y Apellidos]  
-**Fecha de realización:** [DD/MM/2026]  
-**IP del Servidor FTP:** [Ej. 192.168.1.50]  
+**Alumno/a:**
+**Fecha de realización:**
+**IP del Servidor FTP:**
 
 ---
 
